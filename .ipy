@@ -1,0 +1,17 @@
+def add(a,b): return a+b
+def sub(a,b): return a-b
+def mul(a,b): return a*b
+def div(a,b): return a/b
+
+while True:
+    print("\n1.Add 2.Sub 3.Mul 4.Div 5.Exit")
+    choice = int(input("Enter you functon:"))
+    if choice == 5:
+        break
+    a = float(input("Enter first number: "))
+    b = float(input("Enter second number: "))
+    if choice == 1: print("Result:",add(a,b))
+    elif choice == 2: print("Result:", sub(a,b))
+    elif choice == 3: print("Result:", mul(a,b))
+    elif choice == 4: print("Result:", div(a,b))
+    
